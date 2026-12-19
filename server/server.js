@@ -12,4 +12,4 @@ await connectDB();
 
 app.listen(PORT, () => {
     console.log(`Server listens on PORT: ${PORT}`);
-});
+}); 
